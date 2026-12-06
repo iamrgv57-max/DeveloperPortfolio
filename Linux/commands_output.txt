@@ -1,0 +1,53 @@
+=== ls -la ~ ===
+total 68
+drwxr-x--- 8 iamraghav iamraghav 4096 Dec  4 17:41 .
+drwxr-xr-x 3 root      root      4096 Oct 29 05:23 ..
+-rw------- 1 iamraghav iamraghav 5666 Dec  4 18:16 .bash_history
+-rw-r--r-- 1 iamraghav iamraghav  220 Oct 29 05:23 .bash_logout
+-rw-r--r-- 1 iamraghav iamraghav 3771 Oct 29 05:23 .bashrc
+drwxr-x--- 4 iamraghav iamraghav 4096 Nov  5 04:53 .cache
+drwxr-x--- 3 iamraghav iamraghav 4096 Nov  5 04:53 .config
+-rw------- 1 iamraghav iamraghav   73 Dec  4 17:41 .git-credentials
+-rw-r--r-- 1 iamraghav iamraghav  114 Dec  4 17:40 .gitconfig
+drwxr-xr-x 2 iamraghav iamraghav 4096 Nov  5 04:53 .landscape
+-rw------- 1 iamraghav iamraghav   20 Dec  4 15:09 .lesshst
+-rw-r--r-- 1 iamraghav iamraghav   17 Nov  5 05:01 .mid
+drwxr-xr-x 2 iamraghav iamraghav 4096 Nov  5 04:59 .midterm2
+-rw-r--r-- 1 iamraghav iamraghav    0 Dec  6 17:47 .motd_shown
+-rw-r--r-- 1 iamraghav iamraghav  807 Oct 29 05:23 .profile
+drwxr-xr-x 4 iamraghav iamraghav 4096 Dec  3 09:53 cse103_lab
+drwxr-xr-x 2 iamraghav iamraghav 4096 Nov  5 04:58 midterm
+
+=== ps aux | head -10 ===
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.0   3180  2264 hvc0     Sl+  18:26   0:00 /init
+root           5  0.0  0.0   3180  2036 hvc0     Sl+  18:26   0:00 plan9 --control-socket 6 --log-level 4 --server-fd 7 --pipe-fd 9 --log-truncate
+root           8  0.0  0.0   3184  1116 ?        Ss   18:26   0:00 /init
+root           9  0.0  0.0   3200  1124 ?        S    18:26   0:00 /init
+iamragh+      10  0.0  0.0   6268  5660 pts/0    Ss+  18:26   0:00 -bash
+root          97  0.0  0.0   3188  1120 ?        Ss   21:17   0:00 /init
+root          98  0.0  0.0   3204  1192 ?        S    21:17   0:00 /init
+iamragh+      99 12.5  0.0   4948  3760 pts/1    Ss+  21:17   0:00 bash -c cd /mnt/c/Users/iamra/.gemini/antigravity/scratch/DeveloperPortfolio && rm -f Linux/commands_output.txt && { echo '=== ls -la ~ ==='; ls -la ~; echo ''; echo '=== ps aux | head -10 ==='; ps aux | head -10; echo ''; echo '=== df -h ==='; df -h; echo ''; echo '=== free -h ==='; free -h; } > Linux/commands_output.txt
+iamragh+     102  0.0  0.0   7160  4404 pts/1    R+   21:17   0:00 ps aux
+
+=== df -h ===
+Filesystem      Size  Used Avail Use% Mounted on
+none            3.7G     0  3.7G   0% /usr/lib/modules/6.18.33.2-microsoft-standard-WSL2
+none            3.7G  4.0K  3.7G   1% /mnt/wsl
+drivers         475G  373G  102G  79% /usr/lib/wsl/drivers
+/dev/sdd       1007G  2.0G  954G   1% /
+none            3.7G   92K  3.7G   1% /mnt/wslg
+none            3.7G     0  3.7G   0% /usr/lib/wsl/lib
+rootfs          3.7G  2.8M  3.7G   1% /init
+none            3.7G     0  3.7G   0% /run
+none            3.7G     0  3.7G   0% /run/lock
+none            3.7G     0  3.7G   0% /run/shm
+none            3.7G     0  3.7G   0% /run/user
+none            3.7G  104K  3.7G   1% /mnt/wslg/versions.txt
+none            3.7G  104K  3.7G   1% /mnt/wslg/doc
+C:\             475G  373G  102G  79% /mnt/c
+
+=== free -h ===
+               total        used        free      shared  buff/cache   available
+Mem:           7.4Gi       525Mi       6.9Gi       3.0Mi       125Mi       6.8Gi
+Swap:          2.0Gi          0B       2.0Gi
