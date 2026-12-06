@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+pycache/
+*.pyc
+*.pyo
+
+# Environment & Secrets
+.env
+
+# OS generated files
+.DS_Store
+Thumbs.db
