@@ -33,7 +33,7 @@ How each part of the filter works:
 
 ```json
 {
-  "name": null,
+  "name": "Raghav kumar ",
   "repos": 6,
   "followers": 1,
   "joined": "2026-10-20T17:57:19Z"

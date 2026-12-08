@@ -39,3 +39,7 @@ Beginner Developer Ecosystem Portfolio by **Raghav Kumar** (`Roll No: 2601630013
 - **LinkedIn Profile:** [Screenshots/linkedin_profile.png](Screenshots/linkedin_profile.png)
 
 ![Backup Script Execution Demo](Screenshots/backup_demo.png)
+
+![GitHub Profile](Screenshots/github_profile.png)
+
+![LinkedIn Profile](Screenshots/linkedin_profile.png)
